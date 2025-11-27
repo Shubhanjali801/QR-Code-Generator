@@ -1,0 +1,1 @@
+This is a QR code Generation mini Project :>
